@@ -1,4 +1,4 @@
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import {
   useMemo, useState, useRef, useCallback,
 } from 'react';
